@@ -1,0 +1,13 @@
+ultralytics
+supervision
+boxmot
+albumentations
+lap
+opencv-python
+scikit-learn
+pandas
+numpy
+scipy
+pyyaml
+matplotlib
+yt-dlp
